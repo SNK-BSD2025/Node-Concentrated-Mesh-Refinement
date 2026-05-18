@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+
+title: "Node-Concentrated Mesh Refinement Framework for Urban Flood Modelling"
+
+message: "If you use this software, please cite it using the metadata below."
+
+type: software
+
+authors:
+  - family-names: "Pradhan"
+    given-names: "Pravas Ranjan"
+
+affiliation: "Indian Institute of Technology Madras"
+
+keywords:
+  - urban flood modelling
+  - mesh optimization
+  - node-concentrated mesh
+  - SWD junction refinement
+  - 1D-2D coupling
+  - BlueKenue
+  - triangular mesh
+  - stormwater drainage
+
+license: MIT
+
+repository-code: "https://github.com/SNK-BSD2025/Node-Concentrated-Mesh-Refinement"
+
+version: "1.0.0"
+
+date-released: "2026-05-18"
+
+abstract: >
+  A Python-based iterative mesh-quality screening and parameter
+  recommendation framework developed for node-concentrated
+  unstructured triangular mesh refinement in coupled 1D–2D
+  urban flood modelling applications.
